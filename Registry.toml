@@ -1,0 +1,8 @@
+description = "Julia package registry for the github.com/epirecipes epidemiological modeling and infectious disease dynamics suite"
+name = "EpirecipesRegistry"
+repo = "https://github.com/epirecipes/EpirecipesRegistry.git"
+uuid = "c3d8a412-9f4e-4b71-8e23-5a1c7d9b6f04"
+
+[packages.7a4e8c21-9b3f-4e6d-a812-3c5f9e0d41b7]
+name = "RenyiTransferEntropy"
+path = "R/RenyiTransferEntropy"
